@@ -42,8 +42,8 @@ details { border-top: 1px solid var(--edge) }
 details:last-child { border-bottom: 1px solid var(--edge) }
 summary { display: flex; align-items: center; justify-content: space-between; gap: .8rem; cursor: pointer; font-size: 1.12rem; line-height: 1.4; font-weight: 625; padding-block: 1.25rem; list-style: none }
 summary::-webkit-details-marker { display:none }
-summary::after { content: "+"; color: var(--accent); font-size: 1.5rem; font-weight: 400; line-height: 1 }
-details[open] summary::after { content: "−" }
+summary::after { content: ""; flex: 0 0 .55rem; height: .55rem; border: solid var(--accent); border-width: 0 .13rem .13rem 0; transform: rotate(45deg); margin: 0 .25rem .25rem 0 }
+details[open] summary::after { transform: rotate(225deg); margin-bottom: 0 }
 details[open] summary { color: var(--accent); padding-bottom: .65rem }
 details p { padding-bottom: 1.25rem; color: var(--quiet) }
 aside { padding: clamp(1.35rem,3vw,2rem); background: var(--highlight); border-radius: 1.25rem }
@@ -55,6 +55,7 @@ aside a { display: inline-block; font-weight: 600 }
 .directory img { width: 4rem }
 .directory strong, .directory .small { display: block }
 .directory strong { font-size: 1.16rem; letter-spacing: -.025em }
+section#contact { margin-top: 2rem }
 .policy { max-width: 47rem; margin: auto }
 .policy section { padding-block: 1.55rem; border-top: 1px solid var(--edge) }
 .policy header { padding-bottom: 2rem }
